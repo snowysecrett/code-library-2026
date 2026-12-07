@@ -1,4 +1,5 @@
 // Needs KACTL Point.h
+// https://atcoder.jp/contests/awc0163/tasks/awc0163_e
 
 struct Node {
   Node* lc;
